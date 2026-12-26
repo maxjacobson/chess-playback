@@ -32,6 +32,7 @@ Static site deployed to GitHub Pages that replays chess games using PGN files wi
 - Material imbalance display folded into the clock bar (two-line layout)
 - Piece SVGs used for captured pieces instead of Unicode characters
 - Share URLs use base64url encoding to avoid percent-encoding that confuses iOS link detection
+- Bump ruby/setup-ruby in the deploy workflow from v1.151.0 to v1.353.0
 
 ## Roadmap
 
